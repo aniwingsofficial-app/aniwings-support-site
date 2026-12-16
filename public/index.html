@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aesir — Developer &amp; UI Designer</title>
+  <meta name="description" content="Personal portfolio of Aesir — full-stack web developer, Android builder, and UI designer.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="" width="30" height="30">
+        <span>Aesir</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <svg data-icon="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path>
+          </svg>
+          <svg data-icon="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Developer &amp; UI Designer</span>
+          </div>
+          <h1>I'm <span class="accent-word">Aesir</span>. I design interfaces and build web &amp; Android software.</h1>
+          <p class="hero-lead">
+            Building responsive React and Figma interfaces, Java and Spring Boot backends, relational databases, and native Android apps.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="/support.html">Support Aesir</a>
+            <a class="btn btn-secondary" href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Developer summary">
+          <div class="panel-header">
+            <span>aesir.is-a.dev</span>
+            <span>Profile Index</span>
+          </div>
+          <div class="panel-rows">
+            <div class="panel-row">
+              <span>Handle</span>
+              <span>Aesir</span>
+            </div>
+            <div class="panel-row">
+              <span>Focus</span>
+              <span>Web, Android &amp; UI</span>
+            </div>
+            <div class="panel-row">
+              <span>Frontend</span>
+              <span>React, TypeScript, Figma</span>
+            </div>
+            <div class="panel-row">
+              <span>Backend</span>
+              <span>Java, Spring Boot, SQL</span>
+            </div>
+            <div class="panel-row">
+              <span>Mobile</span>
+              <span>Android Studio</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-label">Selected Work</span>
+            <h2 class="section-title">Projects &amp; Prototypes</h2>
+            <p class="section-desc">Web applications, UI prototypes, and interface builds spanning frontend code and Figma design systems.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="code">Web &amp; Code</button>
+            <button class="filter-btn" type="button" data-filter="design">UI / Figma</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="design">
+            <div class="project-preview" aria-hidden="true">
+              <div class="mock-frame">
+                <div class="mock-bar">
+                  <span>01 · MyJio Interface</span>
+                  <span>Figma</span>
+                </div>
+                <div class="mock-lines">
+                  <div>scope: telecom app navigation &amp; layout</div>
+                  <div>focus: accessibility &amp; visual hierarchy</div>
+                  <div>outcome: 25% faster task completion</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Prototype · Mobile UI</span>
+                <span>2023</span>
+              </div>
+              <h3 class="project-title">MyJio Interface</h3>
+              <p class="project-summary">
+                Redesigned the MyJio mobile app with clearer navigation and accessibility improvements, raising UI consistency and reducing key task completion time by 25%.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Figma</span>
+                <span class="tag">Prototype</span>
+                <span class="tag">Mobile UX</span>
+              </div>
+              <div class="project-links">
+                <a class="text-link" href="https://www.figma.com/proto/5Yb0viEcyYi4uBi59n4Kwp/MyJio-App-%E2%80%93-Telecom---Digital-Services-UI--Community-?node-id=8-307" target="_blank" rel="noopener noreferrer">Open Prototype</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="code">
+            <div class="project-preview" aria-hidden="true">
+              <div class="mock-frame">
+                <div class="mock-bar">
+                  <span>02 · Realtime Whiteboard</span>
+                  <span class="mock-pill">Live + Code</span>
+                </div>
+                <div class="mock-lines">
+                  <div>sync: STOMP WebSocket room state &amp; chat</div>
+                  <div>canvas: custom brush engine &amp; shape tools</div>
+                  <div>stack: React, TypeScript, Spring Boot, MySQL</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Full-Stack · Code</span>
+                <span>2025</span>
+              </div>
+              <h3 class="project-title">Realtime Collaboration Whiteboard</h3>
+              <p class="project-summary">
+                Multi-user collaborative drawing canvas with Spring Boot STOMP WebSockets, JWT auth, Flyway/MySQL persistence, custom brush tools, and live presence.
+              </p>
+              <div class="tag-list">
+                <span class="tag">TypeScript</span>
+                <span class="tag">React</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">WebSockets</span>
+              </div>
+              <div class="project-links">
+                <a class="text-link" href="https://realtime-collaboration-whiteboard.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a class="text-link" href="https://github.com/aniwingsofficial-app/realtime-collaboration-whiteboard" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="design">
+            <div class="project-preview" aria-hidden="true">
+              <div class="mock-frame">
+                <div class="mock-bar">
+                  <span>03 · Expense Tracker</span>
+                  <span>Figma</span>
+                </div>
+                <div class="mock-lines">
+                  <div>system: reusable component tokens</div>
+                  <div>layout: mobile-first ledger &amp; charts</div>
+                  <div>goal: consistent personal finance tracking</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Prototype · Design System</span>
+                <span>2025</span>
+              </div>
+              <h3 class="project-title">Expense Tracker</h3>
+              <p class="project-summary">
+                High-fidelity mobile-first expense tracker UI built around reusable Figma components and a structured design system for scalable financial tracking.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Figma</span>
+                <span class="tag">Design System</span>
+                <span class="tag">Mobile UI</span>
+              </div>
+              <div class="project-links">
+                <a class="text-link" href="https://www.figma.com/proto/qMr31Psj3cV7ZJPZ6kwCzv/Expense-track-application" target="_blank" rel="noopener noreferrer">Open Prototype</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="code">
+            <div class="project-preview" aria-hidden="true">
+              <div class="mock-frame">
+                <div class="mock-bar">
+                  <span>04 · Hospital Booking</span>
+                  <span class="mock-pill">Web App</span>
+                </div>
+                <div class="mock-lines">
+                  <div>routes: doctors, services, booking &amp; admin</div>
+                  <div>ui: multi-page clinic workflow &amp; dashboard</div>
+                  <div>stack: React 19, Vite, React Router</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Web App · Code</span>
+                <span>2026</span>
+              </div>
+              <h3 class="project-title">Hospital Booking &amp; Management</h3>
+              <p class="project-summary">
+                Multi-page hospital appointment booking and clinic interface featuring doctor discovery, scheduling workflows, authentication views, and an admin dashboard.
+              </p>
+              <div class="tag-list">
+                <span class="tag">React</span>
+                <span class="tag">Vite</span>
+                <span class="tag">React Router</span>
+                <span class="tag">Framer Motion</span>
+              </div>
+              <div class="project-links">
+                <a class="text-link" href="https://github.com/aniwingsofficial-app/hospital-appointment-booking" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="design">
+            <div class="project-preview" aria-hidden="true">
+              <div class="mock-frame">
+                <div class="mock-bar">
+                  <span>05 · GooglePay UI</span>
+                  <span>Figma</span>
+                </div>
+                <div class="mock-lines">
+                  <div>domain: peer-to-peer payment screens</div>
+                  <div>focus: reduced friction on payment actions</div>
+                  <div>deliverable: interactive Figma flows</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Prototype · FinTech UI</span>
+                <span>2023</span>
+              </div>
+              <h3 class="project-title">GooglePay UI</h3>
+              <p class="project-summary">
+                Redesigned the Google Pay interface in Figma to simplify core transfer navigation and sharpen visual clarity during everyday payment actions.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Figma</span>
+                <span class="tag">FinTech UI</span>
+                <span class="tag">Prototype</span>
+              </div>
+              <div class="project-links">
+                <a class="text-link" href="https://www.figma.com/design/qHOPkURtyPFK3MHyLxK3Mn/MyJio-App-%E2%80%93-Telecom---Digital-Services-UI--Community-" target="_blank" rel="noopener noreferrer">Open Design</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="code">
+            <div class="project-preview" aria-hidden="true">
+              <div class="mock-frame">
+                <div class="mock-bar">
+                  <span>06 · JS Chess Engine</span>
+                  <span class="mock-pill">Code</span>
+                </div>
+                <div class="mock-lines">
+                  <div>rules: legal move validation &amp; turn state</div>
+                  <div>checks: checkmate &amp; stalemate detection</div>
+                  <div>board: interactive HTML5 Canvas UI</div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Algorithms · Code</span>
+                <span>2023</span>
+              </div>
+              <h3 class="project-title">JavaScript Chess Engine</h3>
+              <p class="project-summary">
+                Vanilla JavaScript chess engine implementing piece move legality checks, checkmate and stalemate detection algorithms, and an interactive board UI.
+              </p>
+              <div class="tag-list">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Algorithms</span>
+                <span class="tag">HTML5 Canvas</span>
+              </div>
+              <div class="project-links">
+                <a class="text-link" href="https://github.com/aniwingsofficial-app/js-chess-game" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="section-label">About &amp; Skills</span>
+          <h2 class="section-title">What I work with</h2>
+          <p>
+            I build full-stack web applications, native Android apps, and structured UI design systems under the handle Aesir.
+          </p>
+          <p>
+            On the frontend I work primarily with React, TypeScript, modern CSS, and Figma component systems. On the backend I write Java and Spring Boot services backed by PostgreSQL and MySQL databases, along with native Android development in Android Studio.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-secondary" href="/support.html">Support Work</a>
+          </div>
+        </div>
+
+        <div class="stack-card">
+          <div class="stack-group">
+            <h3>Frontend &amp; UI Systems</h3>
+            <div class="tag-list">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">JavaScript (ES6+)</span>
+              <span class="tag">HTML5 &amp; CSS3</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Framer Motion</span>
+            </div>
+          </div>
+
+          <div class="stack-group">
+            <h3>Backend, Databases &amp; Android</h3>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Microservices</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Android Studio</span>
+            </div>
+          </div>
+
+          <div class="stack-group">
+            <h3>Design &amp; Tooling</h3>
+            <div class="tag-list">
+              <span class="tag">Figma</span>
+              <span class="tag">Framer</span>
+              <span class="tag">Webflow</span>
+              <span class="tag">Miro</span>
+              <span class="tag">Adobe CC</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="section-desc">
+            For questions, feedback, or support inquiries regarding any project on this site, send an email or use the form.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-item-label">Email</span>
+              <a class="contact-item-value" href="mailto:aniwingsofficialdeveloper@gmail.com">aniwingsofficialdeveloper@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form" data-recipient="aniwingsofficialdeveloper@gmail.com" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="Question, feedback, or support">
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Aesir.</span>
+      <nav class="footer-links" aria-label="Footer and legal links">
+        <a href="/terms.html">Terms &amp; Conditions</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/refunds.html">Refund Policy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

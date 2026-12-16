@@ -1,0 +1,9 @@
+name = "aesir-portfolio"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aesir-supporters"
+database_id = "a122e304-b0a0-4b82-83e5-48f5a2308636"
+preview_database_id = "DB"
