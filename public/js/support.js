@@ -76,7 +76,7 @@ function renderSidebarBoards(supporters) {
       .slice(0, 3);
 
     if (!topThree.length) {
-      renderEmptySidebar(topListEl, "No supporters yet. Top contributors will rank here once Razorpay payments are captured.");
+      renderEmptySidebar(topListEl, "No supporters yet. Top contributors will rank here as contributions arrive.");
     } else {
       topListEl.innerHTML = "";
       topThree.forEach((item, index) => {
@@ -223,7 +223,7 @@ async function initSupportPage() {
       empty.className = "supporters-empty";
       empty.textContent = activeTab === "notes"
         ? "No public supporter notes yet."
-        : "No recorded Razorpay payments yet. Captured contributions from Cloudflare D1 will appear here automatically.";
+        : "No contributions recorded yet. Verified supporters and optional public notes appear here after checkout.";
       supportersGrid.appendChild(empty);
       return;
     }
@@ -360,7 +360,7 @@ async function initSupportPage() {
     }
 
     if (!runtimeConfig.razorpayKeyId) {
-      statusEl.textContent = "Razorpay keys are not set yet. Add RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET, and RAZORPAY_WEBHOOK_SECRET in Cloudflare Pages.";
+      statusEl.textContent = "Online checkout is temporarily offline while payment verification is being finalized. Please email aniwingsofficialdeveloper@gmail.com for assistance.";
       return;
     }
 
